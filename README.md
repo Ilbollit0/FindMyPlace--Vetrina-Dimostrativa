@@ -22,7 +22,7 @@
 ## Cosa fa
 
 - **Il tuo piano:** costi, soldi per entrare, risparmio al mese e pratiche con la scadenza.
-- **104 città in 65 Paesi,** con la mappa, i siti per cercare casa e un monumento in 3D.
+- **109 città in 65 Paesi,** con la mappa, i siti per cercare casa e un monumento in 3D.
 - **Le offerte in Italia:** 10 per la luce, 9 per il gas e 7 per internet, con il costo al mese.
 - **All'estero:** bollette, SIM, eSIM, pratiche e vaccini quando servono.
 - **Risparmi e cambio:** un obiettivo al mese e 30 valute.

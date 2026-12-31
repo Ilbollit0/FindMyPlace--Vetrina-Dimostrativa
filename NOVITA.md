@@ -5,6 +5,7 @@ Le cose nuove dell'app, dalla più recente.
 ## 31 dicembre 2026
 
 - **Si parte dal continente:** scegli Europa, America, Asia, Africa o Oceania, poi il Paese e la città.
+- **Cinque città americane in più:** Miami, Austin, Seattle, Washington e Las Vegas. Ora sono 109.
 - **Presentazione** del progetto a slide.
 
 ## 30 dicembre 2026
