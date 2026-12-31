@@ -1,8 +1,8 @@
 /* Presentazione di FindMyPlace: prima il telefono, poi il computer. */
 :root {
-  --back: #e6e5e2;
+  --back: #d2d2cf;
   --ink: #15171b;
-  --soft: #4a4d54;
+  --soft: #44474e;
   --line: #15171b26;
   --blue: #1f56c4;
   --side: clamp(20px, 6vw, 88px);
@@ -107,7 +107,7 @@ ol {
   height: 48px;
   border: 0;
   border-radius: 50%;
-  background: #f3f3f1;
+  background: #e4e4e1;
   color: var(--ink);
   box-shadow: 0 2px 12px #15171b2e;
   cursor: pointer;
@@ -153,7 +153,7 @@ ol {
 }
 .dark {
   background: var(--ink);
-  color: #f3f3f1;
+  color: #e4e4e1;
 }
 .blue .small,
 .dark .small {
