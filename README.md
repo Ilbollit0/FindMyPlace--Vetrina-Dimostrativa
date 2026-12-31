@@ -9,6 +9,8 @@
 
 È il progetto capstone del corso Epicode ed è ancora in lavorazione. **Questa è la vetrina: racconta l'app e le novità. Il codice dell'app sta in una repository privata.**
 
+**[Guarda la presentazione](https://ilbollit0.github.io/FindMyPlace--Vetrina-Dimostrativa/)**
+
 ## Come si presenta
 
 |                                           Il risultato                                            |                                       All'estero                                       |                                        La mappa                                         |
@@ -16,8 +18,6 @@
 | <img src="immagini/risultato.webp" alt="Risultato per Bologna: 1.164 euro al mese" width="250" /> |      <img src="immagini/estero.webp" alt="Le bollette di Dublino" width="250" />       | <img src="immagini/mappa.webp" alt="Mappa di Budapest con le università" width="250" /> |
 |                                         **Città per te**                                          |                                      **Risparmi**                                      |                                  **Cambio dei soldi**                                   |
 |       <img src="immagini/citta.webp" alt="Le città adatte, dalla più adatta" width="250" />       | <img src="immagini/risparmi.webp" alt="Obiettivo e calendario dei mesi" width="250" /> |         <img src="immagini/cambio.webp" alt="Da euro a dollari" width="250" />          |
-
-La presentazione completa, a slide, è `index.html`: scarica la repository e aprilo nel browser.
 
 ## Cosa fa
 
