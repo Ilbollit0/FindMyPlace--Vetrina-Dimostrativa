@@ -1,0 +1,306 @@
+/* Presentazione di FindMyPlace: prima il telefono, poi il computer. */
+:root {
+  --back: #e6e5e2;
+  --ink: #15171b;
+  --soft: #4a4d54;
+  --line: #15171b26;
+  --blue: #1f56c4;
+  --side: clamp(20px, 6vw, 88px);
+  --bar: 60px;
+  color-scheme: light;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+html {
+  scroll-snap-type: y proximity;
+}
+body {
+  background: var(--back);
+  color: var(--ink);
+  font:
+    400 18px/1.5 'Hanken Grotesk',
+    system-ui,
+    sans-serif;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(44px, 6vw, 88px);
+}
+h2 {
+  max-width: 18ch;
+  font-size: clamp(34px, 4.4vw, 64px);
+}
+h3 {
+  font-size: 22px;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+.lead {
+  max-width: 34em;
+  margin-top: 20px;
+  font-size: clamp(19px, 1.6vw, 23px);
+  text-wrap: pretty;
+}
+.small {
+  margin-top: 28px;
+  color: var(--soft);
+  font-size: 16px;
+}
+
+/* Barra in alto e frecce */
+.bar {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: var(--bar);
+  padding: 0 var(--side);
+  background: var(--back);
+  font-weight: 500;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  color: inherit;
+  font-weight: 600;
+  text-decoration: none;
+}
+#counter {
+  color: var(--soft);
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+}
+.arrows {
+  position: fixed;
+  right: var(--side);
+  bottom: max(18px, env(safe-area-inset-bottom));
+  z-index: 2;
+  display: flex;
+  gap: 8px;
+}
+.arrows button {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 50%;
+  background: #f3f3f1;
+  color: var(--ink);
+  box-shadow: 0 2px 12px #15171b2e;
+  cursor: pointer;
+}
+.arrows button:disabled {
+  color: #8d8f94;
+  cursor: default;
+}
+.arrows svg {
+  width: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+
+/* Slide */
+.slide {
+  display: grid;
+  align-items: center;
+  min-height: 100svh;
+  padding: calc(var(--bar) + 28px) var(--side) 92px;
+  border-bottom: 1px solid var(--line);
+  scroll-snap-align: start;
+}
+.inside {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+.split {
+  display: grid;
+  gap: 40px;
+}
+.blue {
+  background: var(--blue);
+  color: #fff;
+}
+.dark {
+  background: var(--ink);
+  color: #f3f3f1;
+}
+.blue .small,
+.dark .small {
+  color: inherit;
+}
+.placey {
+  width: min(100%, 560px);
+  margin: 0 auto;
+}
+
+/* Colonne di testo */
+.columns {
+  display: grid;
+  gap: 28px;
+  margin-top: 44px;
+}
+.columns > * {
+  padding-top: 16px;
+  border-top: 2px solid currentColor;
+}
+.columns p {
+  margin-top: 8px;
+}
+.columns dd {
+  margin: 0;
+  font-size: clamp(44px, 4.6vw, 68px);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+dl.columns > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+}
+.list li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.list li:last-child {
+  border: 0;
+}
+.sources {
+  margin-top: 36px;
+}
+.sources > div {
+  display: grid;
+  gap: 2px 32px;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+.sources dt {
+  font-weight: 600;
+}
+.sources dd {
+  margin: 0;
+}
+
+/* Schermate */
+.phones {
+  display: grid;
+  gap: 28px 20px;
+  justify-items: center;
+}
+.phones img {
+  width: auto;
+  max-height: 68svh;
+  border: 6px solid #101114;
+  border-radius: 34px;
+}
+.phones.four {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  justify-items: start;
+  margin-top: 36px;
+}
+.phones.four img {
+  margin-bottom: 14px;
+  border-width: 4px;
+  border-radius: 24px;
+}
+.phones.four p {
+  color: var(--soft);
+  font-size: 16px;
+}
+.phones.pair {
+  grid-template-columns: 1fr 1fr;
+}
+.phones.pair img {
+  border-width: 4px;
+  border-radius: 24px;
+}
+.screens {
+  display: grid;
+  gap: 24px;
+  margin-top: 36px;
+}
+.screens img {
+  border: 1px solid #15171b40;
+  border-radius: 12px;
+}
+
+/* Sul telefono si scorre con il dito: le frecce coprirebbero il testo. */
+@media (max-width: 699px) {
+  .arrows {
+    display: none;
+  }
+  .slide {
+    padding-bottom: 48px;
+  }
+}
+@media (min-width: 700px) {
+  .sources > div {
+    grid-template-columns: 1fr 1.6fr;
+  }
+  .columns.two {
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+  }
+  .phones.four {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (min-width: 960px) {
+  .split {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 64px;
+  }
+  .columns.three {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .columns.four {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .screens {
+    grid-template-columns: 1fr 1fr;
+  }
+  .phones.four img {
+    max-height: 48svh;
+  }
+}
+/* La barra di scorrimento si vede solo dove c'è il mouse. */
+@media (hover: none) {
+  html {
+    scrollbar-width: none;
+  }
+  html::-webkit-scrollbar {
+    display: none;
+  }
+}

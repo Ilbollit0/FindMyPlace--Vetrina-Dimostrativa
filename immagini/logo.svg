@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <title>FindMyPlace</title>
+  <path d="M26 82 100 24l74 58" fill="none" stroke="#15171b" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="100" cy="122" r="58" fill="#1f56c4"/>
+  <rect x="75" y="101" width="15" height="40" rx="7.5" fill="#fff"/>
+  <rect x="110" y="101" width="15" height="40" rx="7.5" fill="#fff"/>
+</svg>
